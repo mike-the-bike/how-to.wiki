@@ -30,9 +30,7 @@ keytool -genkey -keyalg RSA -alias selfsigned -keystore keystore.jks -storepass 
 ```
 
 ## Java Keytool Commands for Checking
-```bash
 If you need to check the information within a certificate, or Java keystore, use these commands.
-```
 
 **Check a stand-alone certificate**
 ```bash
