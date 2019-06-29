@@ -4,6 +4,8 @@ Visit [SSLShopper](https://www.sslshopper.com/article-most-common-java-keytool-k
 ## Commands for Creating and Importing
 These commands allow you to generate a new Java Keytool keystore file, create a CSR, and import certificates. Any root or intermediate certificates will need to be imported before importing the primary certificate for your domain.
 
+_**Notes:** keystore is your private key and certificate (.crt) is your public certificate that needs to by deployed in the trustore (cacerts)._ 
+
 **Generate a Java keystore and key pair**
 ```bash
 keytool -genkey -alias mydomain -keyalg RSA -keystore keystore.jks -keysize 2048
