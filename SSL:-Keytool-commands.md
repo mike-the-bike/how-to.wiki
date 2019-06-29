@@ -26,7 +26,7 @@ keytool -import -trustcacerts -alias mydomain -file mydomain.crt -keystore keyst
 
 **Generate a keystore and self-signed certificate (see [How to Create a Self Signed Certificate using Java Keytoolfor more info](https://www.sslshopper.com/article-how-to-create-a-self-signed-certificate-using-java-keytool.html))**
 ```bash
-keytool -genkey -keyalg RSA -alias selfsigned -keystore keystore.jks -storepass password -validity 360 -keysize 2048
+keytool -genkey -keyalg RSA -alias selfsigned -keystore keystore.jks -storepass password -keysize 2048 [-validity 360]
 ```
 
 ## Java Keytool Commands for Checking
